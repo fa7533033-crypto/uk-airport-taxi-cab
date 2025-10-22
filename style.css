@@ -1,0 +1,49 @@
+
+:root{
+  --bg:#f6f9ff; --bg2:#eef4ff; --ink:#0f172a; --muted:#5b6b86;
+  --card:#ffffff; --border:rgba(10,25,50,.10);
+  --cta1:#111827; --cta2:#f59e0b; --cta3:#fbbf24;
+  --ring: rgba(17,24,39,.12);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);
+  background: radial-gradient(900px 600px at 90% -10%, rgba(245,158,11,.15), transparent 40%),
+              radial-gradient(800px 600px at -20% 20%, rgba(59,130,246,.10), transparent 40%),
+              linear-gradient(180deg, var(--bg), var(--bg2));}
+.wrap{max-width:980px;margin:0 auto;padding:22px clamp(16px,4vw,28px)}
+.hero{margin-top:10px;display:grid;gap:18px;grid-template-columns:1.1fr .9fr}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:clamp(16px,2.5vw,18px);margin:2px 0 8px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:18px;
+  box-shadow:0 10px 30px rgba(10,25,50,.06);backdrop-filter:saturate(120%) blur(2px)}
+.badges{display:flex;gap:8px;flex-wrap:wrap}
+.badge{border:1px solid var(--border);border-radius:999px;padding:8px 12px;background:#fff}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 18px;border-radius:14px;font-weight:800;text-decoration:none}
+.btn.call{background:linear-gradient(135deg,var(--cta2),var(--cta3));color:#1f2937;box-shadow:0 10px 28px rgba(245,158,11,.35)}
+.btn.ghost{background:#111827;color:#fff}
+.grid{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.list{display:grid;gap:8px}
+.item{display:flex;gap:10px;align-items:flex-start}
+.dot{width:10px;height:10px;border-radius:50%;background:#10b981;margin-top:8px}
+fieldset{border:1px solid var(--border);border-radius:16px;padding:14px}
+label{font-size:12px;color:var(--muted);display:block;margin:4px 0}
+input,select{width:100%;padding:12px;border-radius:12px;border:1px solid var(--border);background:#f9fbff}
+footer{color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px;padding:12px 0;border-top:1px solid var(--border)}
+/* sticky call */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:none;justify-content:center;gap:12px;padding:10px;background:linear-gradient(135deg,#0f172a,#1f2937);border-top:1px solid rgba(255,255,255,.15)}
+.callbar a{color:#fff;text-decoration:none;font-weight:800;padding:10px 16px;border-radius:12px;background:rgba(255,255,255,.12)}
+@media(max-width:760px){.callbar{display:flex}}
+.fab{position:fixed;right:16px;bottom:84px;width:62px;height:62px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#111;text-decoration:none;font-weight:900;box-shadow:0 12px 28px rgba(0,0,0,.25)}
+@media(min-width:761px){.fab{display:none}}
+/* location nav chips */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.chips a{background:#fff;border:1px solid var(--border);border-radius:999px;padding:8px 12px;text-decoration:none;color:#111;font-weight:700}
+/* header mini brand */
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:44px;height:44px;border-radius:14px;background:conic-gradient(from 180deg,#2563eb,#06b6d4,#2563eb)}
+.brand h2{margin:0;font-size:18px;letter-spacing:.2px}
